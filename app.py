@@ -120,7 +120,8 @@ ax.set_title("BIỂU ĐỒ ĐIỂM TỔNG KẾT CỦA 10 SINH VIÊN")
 ax.set_xlabel("Họ và tên sinh viên")
 ax.set_ylabel("Điểm tổng kết")
 
-ax.set_ylim(0, 10)ax.tick_params(axis="x", rotation=45)
+ax.set_ylim(0, 10)
+ax.tick_params(axis="x", rotation=45)
 
 ax.grid(axis="y", linestyle="--", alpha=0.5)
 
